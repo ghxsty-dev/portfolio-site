@@ -1,12 +1,36 @@
 [
   {
-    "id": 1,
-    "title": "SkyBlue Tasarım Hizmetleri",
-    "description": "Kurumsal tasarım, UI/UX tasarım ve web geliştirme hizmetleri sunan bir platform.",
-    "image": "/images/projects/ecommerce.jpg",
-    "tags": ["Tasarım", "Discord", "SkyBlue", "Kurumsal Tasarımlar"],
-    "link": "https://discord.gg/HsN45TjmUF",
-    "github": "https://discord.gg/HsN45TjmUF",
-    "featured": true
+    "id": "skyblue",
+    "title": "SKYBLUE",
+    "subtitle": "design services",
+    "description": "Kurumsal tasarim, UI/UX ve web hizmetleri. SkyBlue icin kimlik, arayuz ve front-end.",
+    "tags": ["design", "ui/ux", "next.js"],
+    "link": "https://skyblue-site.vercel.app",
+    "repo": "https://github.com/ghxsty-dev/skyblue-site"
+  },
+  {
+    "id": "victus-control",
+    "title": "VICTUS CONTROL",
+    "subtitle": "desktop utility",
+    "description": "HP Victus fan egrisi ve CPU/GPU guc limiti. Tauri + Rust ile yazilmis kucuk bir kontrol paneli.",
+    "tags": ["rust", "tauri", "desktop"],
+    "repo": "https://github.com/ghxsty-dev/victus-control"
+  },
+  {
+    "id": "glitch-music",
+    "title": "GLITCH MUSIC",
+    "subtitle": "discord music player",
+    "description": "Next generation music player. Discord uzerinden calan, siraya alan ve karistiran bir bot.",
+    "tags": ["javascript", "discord.js", "music"],
+    "link": "https://discord.gg/HKXRTySDhv",
+    "repo": "https://github.com/ghxsty-dev/glitch-music"
+  },
+  {
+    "id": "portfolio",
+    "title": "PORTFOLIO v2",
+    "subtitle": "this site",
+    "description": "Sifirdan yazilmis ascii portfolyo. Goruntu yok, renk yok, sadece karakterler var.",
+    "tags": ["next.js", "ascii", "monochrome"],
+    "repo": "https://github.com/ghxsty-dev/portfolio-site"
   }
 ]

@@ -1,50 +1,82 @@
-import { HiMail } from "react-icons/hi"
-import { FaDiscord, FaGithub, FaInstagram } from "react-icons/fa"
-import AnimatedSection from "./AnimatedSection"
+import SectionTitle from "./SectionTitle"
+import CopyButton from "./CopyButton"
 
-const socialLinks = [
-  { icon: HiMail, label: "Email", key: "email" },
-  { icon: FaDiscord, label: "Discord", key: "discord" },
-  { icon: FaGithub, label: "GitHub", key: "github" },
-  { icon: FaInstagram, label: "Instagram", key: "instagram" },
-]
+function plain(value) {
+  return String(value || "").replace(/^https?:\/\//, "").replace(/\/$/, "")
+}
 
 export default function Contact({ profile }) {
+  const social = profile.social
+  const rows = [
+    {
+      key: "mail",
+      value: social.email,
+      href: `mailto:${social.email}`,
+      copy: true
+    },
+    {
+      key: "discord",
+      value: social.discord,
+      href: null,
+      copy: true
+    },
+    {
+      key: "github",
+      value: plain(social.github),
+      href: social.github,
+      copy: false
+    },
+    {
+      key: "instagram",
+      value: plain(social.instagram),
+      href: social.instagram,
+      copy: false
+    }
+  ]
+
   return (
-    <section className="min-h-screen flex items-center justify-center py-24" style={{ background: "#000" }}>
-      <div className="section-container">
-        <AnimatedSection>
-          <p className="text-xs mb-2 text-center" style={{ color: "#555" }}>İletişim</p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-8 text-center">Contact</h2>
-        </AnimatedSection>
+    <section id="contact" className="section wrap">
+      <SectionTitle index="05" title="CONTACT" note="say hello" />
 
-        <div className="max-w-lg mx-auto space-y-3">
-          {socialLinks.map((link, i) => {
-            const value = profile.social[link.key]
-            if (!value) return null
-            const href = link.key === "email" ? `mailto:${value}` : value
-            const isExternal = link.key !== "email"
+      <div className="contact-grid">
+        <div>
+          <p className="comment">// social.txt</p>
+          <ul className="social-list">
+            {rows.map((row) => (
+              <li className="social-row" key={row.key}>
+                <span className="social-key">{row.key}</span>
+                <span className="social-val">
+                  {row.href ? (
+                    <a href={row.href} target="_blank" rel="noopener noreferrer">
+                      {row.value}
+                    </a>
+                  ) : (
+                    row.value
+                  )}
+                </span>
+                <span className="social-copy">
+                  {row.copy ? <CopyButton value={row.value} label="copy" /> : null}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
 
-            return (
-              <AnimatedSection key={link.key} delay={i * 0.1}>
-                <a href={href} target={isExternal ? "_blank" : undefined} rel={isExternal ? "noopener noreferrer" : undefined}
-                  className="flex items-center gap-4 px-4 py-3.5 rounded-lg transition-all"
-                  style={{ background: "#0a0a0a", border: "1px solid #1a1a1a" }}
-                  onMouseEnter={(e) => e.currentTarget.style.borderColor = "#333"}
-                  onMouseLeave={(e) => e.currentTarget.style.borderColor = "#1a1a1a"}
-                >
-                  <link.icon size={18} style={{ color: "#555" }} />
-                  <div className="min-w-0 flex-1">
-                    <p className="text-sm text-white">{link.label}</p>
-                    <p className="text-xs truncate" style={{ color: "#666" }}>{value}</p>
-                  </div>
-                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style={{ flexShrink: 0, opacity: 0.3 }}>
-                    <path d="M5 2L10 7L5 12" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </a>
-              </AnimatedSection>
-            )
-          })}
+        <div className="contact-note">
+          <p className="comment">// contact.msg</p>
+          <p>
+            Freelance isler, is birlikleri ve garip fikirler icin acigim. En hizli yol:
+            mail veya discord.
+          </p>
+          <p className="dim">
+            no forms. no newsletters. just a terminal and an inbox.
+          </p>
+          <div className="contact-actions">
+            <a className="btn btn-primary" href={`mailto:${social.email}`}>
+              [ SEND MAIL ]
+            </a>
+            <CopyButton value={social.email} label="copy mail" />
+          </div>
         </div>
       </div>
     </section>

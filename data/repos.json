@@ -1,0 +1,101 @@
+[
+  {
+    "name": "victus-control",
+    "description": "HP Victus fan egrisi + CPU/GPU guc limiti (Tauri + Rust, Ryzen 7840HS + RTX 4060)",
+    "language": "Rust",
+    "stars": 0,
+    "pushed_at": "2026-09-28T15:45:45Z",
+    "html_url": "https://github.com/ghxsty-dev/victus-control",
+    "homepage": null
+  },
+  {
+    "name": "skyblue-site",
+    "description": "SkyBlue Tasarim Hizmetleri Sitesi",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2026-09-12T09:41:41Z",
+    "html_url": "https://github.com/ghxsty-dev/skyblue-site",
+    "homepage": "https://skyblue-site.vercel.app"
+  },
+  {
+    "name": "sb-musteri-sistemi",
+    "description": "SkyBlue musteri yonetim sistemi.",
+    "language": "",
+    "stars": 0,
+    "pushed_at": "2026-08-29T15:13:38Z",
+    "html_url": "https://github.com/ghxsty-dev/sb-musteri-sistemi",
+    "homepage": null
+  },
+  {
+    "name": "portfolio-site",
+    "description": "This site. ASCII only, black and white, no images.",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushed_at": "2026-08-13T21:07:37Z",
+    "html_url": "https://github.com/ghxsty-dev/portfolio-site",
+    "homepage": "https://portfolio-site-eight-sandy.vercel.app"
+  },
+  {
+    "name": "skyblue-bot-panel",
+    "description": "SkyBlue Discord bot control panel.",
+    "language": "HTML",
+    "stars": 0,
+    "pushed_at": "2026-07-23T12:27:15Z",
+    "html_url": "https://github.com/ghxsty-dev/skyblue-bot-panel",
+    "homepage": "https://skyblue-bot-panel.vercel.app"
+  },
+  {
+    "name": "animecix-party-discord",
+    "description": "AnimeciX watch party bridge for Discord.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2026-07-17T10:49:28Z",
+    "html_url": "https://github.com/ghxsty-dev/animecix-party-discord",
+    "homepage": "https://animecix-party-discord.vercel.app"
+  },
+  {
+    "name": "mangitto-desktop",
+    "description": "Mangitto Desktop App",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushed_at": "2026-07-16T11:26:32Z",
+    "html_url": "https://github.com/ghxsty-dev/mangitto-desktop",
+    "homepage": null
+  },
+  {
+    "name": "ghxsty.lol",
+    "description": "Personal site and experiments.",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2026-06-09T16:05:27Z",
+    "html_url": "https://github.com/ghxsty-dev/ghxsty.lol",
+    "homepage": "https://ghxsty-lol.vercel.app"
+  },
+  {
+    "name": "glitch-music",
+    "description": "Next generation Music Player",
+    "language": "JavaScript",
+    "stars": 2,
+    "pushed_at": "2026-05-30T00:00:00Z",
+    "html_url": "https://github.com/ghxsty-dev/glitch-music",
+    "homepage": "https://discord.gg/HKXRTySDhv"
+  },
+  {
+    "name": "glitch-site",
+    "description": "GLITCH Promotion Site",
+    "language": "CSS",
+    "stars": 0,
+    "pushed_at": "2026-05-20T00:00:00Z",
+    "html_url": "https://github.com/ghxsty-dev/glitch-site",
+    "homepage": null
+  },
+  {
+    "name": "glitch-player",
+    "description": "Windows video player",
+    "language": "",
+    "stars": 0,
+    "pushed_at": "2026-05-10T00:00:00Z",
+    "html_url": "https://github.com/ghxsty-dev/glitch-player",
+    "homepage": null
+  }
+]

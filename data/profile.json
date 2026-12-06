@@ -1,15 +1,41 @@
 {
   "name": "ghxsty",
-  "title": "Full Stack Developer",
-  "bio": "Yarı profesyonel tasarımcıyım. Kurumsal tasarım, UI/UX tasarım ve D.js, JavaScript konularında uzmanım.",
-  "about": {
-    "description": "",
-    "skills": [
-      "Kurumsal Tasarım",
-      "UI/UX Tasarım",
-      "D.js | JavaScript"
-    ]
-  },
+  "handle": "ghxsty-dev",
+  "role": "graphic designer & front-end developer",
+  "company": "GLITCH Productions",
+  "location": "istanbul, tr",
+  "status": "open for work",
+  "shortBio": "graphic designer and front-end developer based in istanbul. i make interfaces, discord bots and small tools that solve my own problems.",
+  "bio": [
+    "Yari profesyonel tasarimciyim. Kurumsal tasarim, UI/UX tasarim ve Discord.js / JavaScript konularinda uzmanim.",
+    "Arayuzleri sade, hizli ve karakterli tutmayi seviyorum. Bazen botlar, bazen garip deneyler yaziyorum. Bosluk da bir tasarim ogesidir.",
+    "Bu site bir deneme: goruntu yok, renk yok, sadece karakterler var."
+  ],
+  "skills": [
+    { "name": "ui/ux design", "value": 90 },
+    { "name": "graphic design", "value": 88 },
+    { "name": "front-end", "value": 85 },
+    { "name": "discord.js", "value": 85 },
+    { "name": "react / next.js", "value": 80 },
+    { "name": "typescript", "value": 72 },
+    { "name": "rust / tauri", "value": 45 }
+  ],
+  "stack": [
+    "next.js",
+    "react",
+    "typescript",
+    "javascript",
+    "discord.js",
+    "rust",
+    "tauri",
+    "figma"
+  ],
+  "now": [
+    { "k": "building", "v": "skyblue-site" },
+    { "k": "learning", "v": "rust" },
+    { "k": "listening", "v": "crystal castles - untrust us" },
+    { "k": "open for", "v": "freelance / collabs" }
+  ],
   "social": {
     "email": "kivancghxsty@gmail.com",
     "discord": "ghxsty.lol",

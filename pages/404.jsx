@@ -1,22 +1,35 @@
+import Head from "next/head"
 import Link from "next/link"
+import Banner from "@/components/Banner"
 
 export default function Custom404() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-black">
-      <div className="text-center px-4">
-        <h1 className="text-8xl sm:text-9xl font-bold text-white tracking-tight mb-4">
-          404
-        </h1>
-        <p className="text-lg text-gray-500 mb-8">
-          Aradığın sayfa bulunamadı.
+    <>
+      <Head>
+        <title>404 // ghxsty</title>
+        <meta name="description" content="page not found." />
+      </Head>
+
+      <main className="notfound wrap">
+        <p className="comment">// error.log</p>
+        <Banner />
+        <pre className="notfound-box">{`+--[ 404 ]--------------------------------+
+| page not found.                         |
+| the file you requested does not exist.  |
++-----------------------------------------+`}</pre>
+        <p className="hero-line">
+          <span className="prompt">ghxsty@portfolio:~$</span> cat /requested-page
         </p>
-        <Link
-          href="/"
-          className="inline-block px-6 py-3 border border-gray-700 text-white rounded-lg hover:bg-white hover:text-black transition-colors duration-300"
-        >
-          Ana Sayfaya Dön
-        </Link>
-      </div>
-    </section>
+        <p className="dim">cat: no such file or directory.</p>
+        <p className="notfound-actions">
+          <Link className="btn btn-primary" href="/">
+            [ CD /HOME ]
+          </Link>
+          <a className="btn" href="https://github.com/ghxsty-dev/portfolio-site">
+            [ SOURCE ]
+          </a>
+        </p>
+      </main>
+    </>
   )
 }
